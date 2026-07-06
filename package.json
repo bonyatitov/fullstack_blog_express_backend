@@ -1,0 +1,20 @@
+{
+  "name": "blog-backend",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Bogdan",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.7.4",
+    "nodemon": "^3.1.14"
+  }
+}
